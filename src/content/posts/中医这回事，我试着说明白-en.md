@@ -1,6 +1,7 @@
 ---
 title: Understanding Traditional Chinese Medicine—Let Me Explain It Clearly
 lang: en
+draft: false
 category: heritage
 summary: Seek immediate medical attention at a hospital for emergencies,
   critical illnesses, traumatic injuries, or infections. Traditional Chinese
@@ -11,7 +12,6 @@ cover: /media/uploads/haomai.jpg
 location: 上海
 pinned: false
 pubDate: 2026-12-14T15:06:00.000+08:00
-draft: true
 ---
 A Dutch friend asked me: “Is Traditional Chinese Medicine (TCM) witchcraft?”
 
